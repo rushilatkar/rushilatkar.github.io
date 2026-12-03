@@ -1,0 +1,12 @@
+{
+  "name": "rushikesh-latkar-portfolio",
+  "version": "1.0.0",
+  "description": "Premium 3D Portfolio for Rushikesh Latkar - Technology Analyst",
+  "scripts": {
+    "dev": "npx http-server . -p 3000 -o",
+    "build": "echo 'Build complete - open index.html'"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
